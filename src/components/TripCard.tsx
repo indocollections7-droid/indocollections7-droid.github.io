@@ -1,3 +1,4 @@
+import { track } from '../lib/analytics'
 import { cta } from '../config'
 import type { Trip } from '../types'
 import { dateRange, nightsOf, isPast } from '../lib/trips'
@@ -6,7 +7,9 @@ import { getShip } from '../lib/ships'
 export default function TripCard({ trip: t }: { trip: Trip }) {
   const past = isPast(t); const ship = getShip(t.shipId) ?? { name: `Unknown ship (${t.shipId})` }
   return (
-    <a href={t.itineraryPdf} download={`IHC-${ship.name}-${t.departureDate}.pdf`} target="_blank" rel="noreferrer" className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-md shadow-navy/10 transition hover:-translate-y-1 hover:shadow-xl">
+    <a href={t.itineraryPdf} onClick={() => track('download_trip_pdf', { ship: ship.name, route: t.route, departure: t.departureDate })} download={`IHC-${ship.name}-${t.departureDate}.pdf`}
+target="_blank" rel="noreferrer"
+className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-md shadow-navy/10 transition hover:-translate-y-1 hover:shadow-xl">
       <div className="relative aspect-[4/3] overflow-hidden bg-navy">
         <img src={t.coverImage} alt={ship.name} loading="lazy" className={`h-full w-full object-cover transition duration-500 group-hover:scale-105 ${past ? 'grayscale' : ''}`} />
       </div>

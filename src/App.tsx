@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { pageView } from './lib/analytics'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
@@ -8,7 +9,7 @@ import Trips from './pages/Trips'
 import Fleet from './pages/Fleet'
 import About from './pages/About'
 
-function ScrollTop() { const { pathname } = useLocation(); useEffect(() => { window.scrollTo(0, 0) }, [pathname]); return null }
+function ScrollTop() { const { pathname } = useLocation(); useEffect(() => { window.scrollTo(0, 0); pageView(pathname) }, [pathname]); return null }
 
 export default function App() {
   return (<>
