@@ -1,3 +1,4 @@
+import Hero from '../components/Hero'
 import data from '../data/marine.json'
 // Photo collection. Add or remove photo paths in src/data/marine.json
 export default function MarineLife() {
