@@ -4,6 +4,7 @@ import OfficialRep from '../components/OfficialRep'
 import SectionTitle from '../components/SectionTitle'
 import WhyLegend from '../components/WhyLegend'
 import MaldivesMap from '../components/MaldivesMap'
+import MarinePreview from '../components/MarinePreview'
 import ActivityStrip from '../components/ActivityStrip'
 import FleetGrid from '../components/FleetGrid'
 import TripGrid from '../components/TripGrid'
@@ -13,7 +14,7 @@ import brand from '../data/brand.json'
 import { upcomingTrips } from '../lib/trips'
 export default function Home() {
   return (<>
-    <Hero tall title="Escape to the Maldives with Us."
+    <Hero tall title="Escape to sea. Discover the Maldives differently."
       kicker={<><p className="mb-3 font-display text-sm font-bold tracking-widest text-mist">MALDIVES LIVEABOARD BY MALDIVES LEGEND</p><OfficialRep /></>}
       sub="Explore Maldives liveaboard adventures with Maldives Legend, represented officially in Indonesia by Indo Holiday Collections." ctaLabel="EXPLORE TRIPS" ctaTo="/trips">
       <WhatsAppButton ghost label="TALK TO OUR TEAM" /></Hero>
@@ -26,6 +27,7 @@ export default function Home() {
     </section>
     <WhyLegend />
     <ActivityStrip />
+    <MarinePreview />
     <section className="bg-white py-16"><div className="wrap"><SectionTitle title="The fleet" sub="What you can sail on." /><FleetGrid />
       <Link to="/fleet" className="mt-8 inline-block font-display font-bold text-ocean">SEE THE FULL FLEET →</Link></div></section>
     <section className="wrap py-16"><SectionTitle title="Find the trip that fits your next escape." sub="Check the dates, then dive into the details." />
