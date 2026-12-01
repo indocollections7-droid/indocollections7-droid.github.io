@@ -7,6 +7,7 @@ import WhatsAppButton from './components/WhatsAppButton'
 import Home from './pages/Home'
 import Trips from './pages/Trips'
 import Fleet from './pages/Fleet'
+import MarineLife from './pages/MarineLife'
 import About from './pages/About'
 
 function ScrollTop() { const { pathname } = useLocation(); useEffect(() => { window.scrollTo(0, 0); pageView(pathname) }, [pathname]); return null }
@@ -19,6 +20,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/trips" element={<Trips />} />
         <Route path="/testimonials" element={<Navigate to="/about" replace />} />
+        <Route path="/marine-life" element={<MarineLife />} />
         <Route path="/fleet" element={<Fleet />} />
         <Route path="/about" element={<About />} />
         <Route path="*" element={<Home />} />
