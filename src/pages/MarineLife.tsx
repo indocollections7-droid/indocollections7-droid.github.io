@@ -5,7 +5,7 @@ export default function MarineLife() {
   return (<>
     <section className="bg-deep pb-10 pt-16 text-white"><div className="wrap">
       <h1 className="text-4xl uppercase sm:text-5xl lg:text-6xl">Marine life</h1>
-      <p className="mt-4 max-w-xl text-lg text-white/80">A look at what lives beneath the surface.</p>
+      <p className="mt-4 max-w-xl text-lg text-white/80">Discover the wonders that live beneath the surface.</p>
     </div></section>
     <section className="wrap py-10">
       <div className="columns-2 gap-3 md:columns-3 md:gap-4">
