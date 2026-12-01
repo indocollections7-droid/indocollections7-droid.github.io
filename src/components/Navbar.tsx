@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { track } from '../lib/analytics'
 import { waLink, generalMessage } from '../lib/whatsapp'
-const links = [['/', 'HOME'], ['/about', 'ABOUT'], ['/fleet', 'FLEET'], ['/trips', 'TRIPS']]
+const links = [['/', 'HOME'], ['/about', 'ABOUT'], ['/fleet', 'FLEET'], ['/marine', 'MARINE'], ['/trips', 'TRIPS']]
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const cls = ({ isActive }: { isActive: boolean }) => `font-display text-sm font-bold tracking-wide transition ${isActive ? 'text-ocean' : 'text-deep/80 hover:text-deep'}`
