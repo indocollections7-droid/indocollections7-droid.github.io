@@ -9,7 +9,7 @@ export default function Footer() {
           <p className="max-w-xs text-sm">Official Representative of Maldives Legend in Indonesia. See you beneath the surface.</p>
         </div>
         <div className="flex gap-6 text-sm font-bold">
-          <Link to="/about" className="hover:text-white">About</Link><Link to="/fleet" className="hover:text-white">Fleet</Link><Link to="/marine-life" className="hover:text-white">Marine</Link><Link to="/trips" className="hover:text-white">Trips</Link>
+          <Link to="/home" className="hover:text-white">Home</Link><Link to="/about" className="hover:text-white">About</Link><Link to="/fleet" className="hover:text-white">Fleet</Link><Link to="/marine-life" className="hover:text-white">Marine</Link><Link to="/trips" className="hover:text-white">Trips</Link>
         </div>
         <p className="text-sm">WhatsApp {company.whatsappDisplay}</p>
       </div>
