@@ -14,7 +14,7 @@ import brand from '../data/brand.json'
 import { upcomingTrips } from '../lib/trips'
 export default function Home() {
   return (<>
-    <Hero tall title="Escape to sea. Discover the Maldives differently."
+    <Hero tall title="Escape to the Maldives with Us."
       kicker={<><p className="mb-3 font-display text-sm font-bold tracking-widest text-mist">MALDIVES LIVEABOARD BY MALDIVES LEGEND</p><OfficialRep /></>}
       sub="Explore Maldives liveaboard adventures with Maldives Legend, represented officially in Indonesia by Indo Holiday Collections." ctaLabel="EXPLORE TRIPS" ctaTo="/trips">
       <WhatsAppButton ghost label="TALK TO OUR TEAM" /></Hero>
