@@ -1,5 +1,6 @@
 {
   "photos": [
+//potrait
     "/images/MARINE/potrait/DSC00465.jpg",
     "/images/MARINE/potrait/DSC00795.jpg",
     "/images/MARINE/potrait/DSC00941.jpg",
@@ -10,5 +11,45 @@
     "/images/MARINE/potrait/DSC02396.jpg",
     "/images/MARINE/potrait/n_DSC06827s.jpg",
     "/images/MARINE/potrait/n_DSC06879s.jpg"
+//landscape
+    "/images/MARINE/landscape/DSC01460.jpg",
+    "/images/MARINE/landscape/DSC03252.jpg",
+    "/images/MARINE/landscape/DSC02395.jpg",
+    "/images/MARINE/landscape/DSC03382.jpg",
+    "/images/MARINE/landscape/DSC00419.jpg",
+    "/images/MARINE/landscape/DSC03489.jpg",
+    "/images/MARINE/landscape/DSC03559.jpg",
+    "/images/MARINE/landscape/DSC00448.jpg",
+    "/images/MARINE/landscape/DSC02357.jpg",
+    "/images/MARINE/landscape/DSC03399.jpg",
+    "/images/MARINE/landscape/DSC02345.jpg",
+    "/images/MARINE/landscape/DSC03440 (1).jpg",
+    "/images/MARINE/landscape/DSC02331.jpg",
+    "/images/MARINE/landscape/DSC03429.jpg",
+    "/images/MARINE/landscape/DSC00394.jpg",
+    "/images/MARINE/landscape/DSC01428.jpg",
+    "/images/MARINE/landscape/DSC01205.jpg",
+    "/images/MARINE/landscape/DSC01984.jpg",
+    "/images/MARINE/landscape/DSC02352.jpg",
+    "/images/MARINE/landscape/DSC02347.jpg"
+    "/images/MARINE/landscape/DSC01122.jpg",
+    "/images/MARINE/landscape/DSC00391.jpg",
+    "/images/MARINE/landscape/DSC00420.jpg",
+    "/images/MARINE/landscape/DSC00419.jpg",
+    "/images/MARINE/landscape/DSC01247.jpg",
+    "/images/MARINE/landscape/DSC01205.jpg",
+    "/images/MARINE/landscape/DSC03472.jpg",
+    "/images/MARINE/landscape/n_DSC06309s.jpg",
+    "/images/MARINE/landscape/n_DSC06314s.jpg",
+    "/images/MARINE/landscape/n_DSC06541s.jpg",
+    "/images/MARINE/landscape/n_DSC06789s.jpg",
+    "/images/MARINE/landscape/n_DSC06990s.jpg",
+    "/images/MARINE/landscape/n_DSC07210s.jpg",
+    "/images/MARINE/landscape/DSC01296.jpg",
+    "/images/MARINE/landscape/DSC01324.jpg",
+    "/images/MARINE/landscape/DSC01352.jpg",
+    "/images/MARINE/landscape/DSC01986.jpg",
+    "/images/MARINE/landscape/DSC03547.jpg",
+    "/images/MARINE/landscape/DSC02432.jpg"
   ]
 }
