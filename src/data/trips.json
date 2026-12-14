@@ -17,7 +17,16 @@
     "coverImage": "/images/TRIPS/NONI-BOM-ODYSSEY-2027.jpg",
     "itineraryPdf": "/pdf/TRIPS/NONI-BOM-ODYSSEY-2027.pdf"
   },
-
+  {
+    "hidden": true,
+    "id": "y-sep-2027",
+    "shipId": "y",
+    "departureDate": "2027-09-25",
+    "returnDate": "2027-10-02",
+    "route": "Hanifaru Bay",
+    "coverImage": "/images/TRIPS/OT-HANIFARU-Y-2027.jpg",
+    "itineraryPdf": "/pdf/TRIPS/OT-HANIFARU-Y-2027.pdf"
+  },
   {
     "id": "y-mar-2028",
     "shipId": "y",
