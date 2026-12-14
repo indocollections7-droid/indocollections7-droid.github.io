@@ -1,6 +1,6 @@
 import raw from '../data/trips.json'
 import type { Trip } from '../types'
-export const allTrips = (raw as (Trip & { hidden?: boolean })[]).slice().sort((a, b) => a.departureDate.localeCompare(b.departureDate))
+export const allTrips = (raw as (Trip & { hidden?: boolean })[]).filter((t) => !t.hidden).slice().sort((a, b) => a.departureDate.localeCompare(b.departureDate))
 const fmt = (iso: string, o: Intl.DateTimeFormatOptions) =>
   new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { ...o, timeZone: 'UTC' })
 export const yearOf = (t: Trip) => Number(t.departureDate.slice(0, 4))
